@@ -1,7 +1,6 @@
 :root {
-    --background: #ffffff;
+    --background: #fff;
     --text-color: #000000;
-    --secondary-color: #616161;
     --link-color: #337fd2;
 }
 
@@ -9,38 +8,8 @@
     :root{
         --background:#161618;
         --text-color: #f2f5f4;
-        --secondary-color: #888888;
         --link-color: #75c0c7;
     }
-}
-
-/* Material Design icons: https://developers.google.com/fonts/docs/material_icons */
-@font-face {
-    font-family: 'Material Icons';
-    font-style: normal;
-    font-weight: 400;
-    src: local('Material Icons'),
-        local('MaterialIcons-Regular'),
-        url(material-icons/MaterialIcons-Regular.woff2) format('woff2');
-}
-
-.material-icons {
-    font-family: 'Material Icons';
-    font-weight: normal;
-    font-style: normal;
-    font-size: large;
-    display: inline-flex;
-    vertical-align: middle;
-    line-height: 1;
-    text-transform: none;
-    letter-spacing: normal;
-    word-wrap: normal;
-    white-space: nowrap;
-    direction: ltr;
-
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    -moz-osx-font-smoothing: grayscale;
 }
 
 body {
@@ -48,7 +17,6 @@ body {
     background:var(--background);
     color:var(--text-color);
     font-size: large;
-    min-width: max-content;
 }
 
 a {
@@ -64,11 +32,7 @@ h3, .center {
 }
 
 .text-secondary {
-    color:var(--secondary-color);
-}
-
-.text-secondary > a {
-    text-decoration: none;
+    color:#888888;
 }
 
 .mono {
@@ -80,4 +44,29 @@ h3, .center {
     border-color: #264BB1;
     border-radius: 5px;
     padding: 2%;
+}
+body {
+    min-width: 420px;
+}
+
+.file {
+    margin: 4px 0;
+}
+
+.download {
+    cursor: pointer;
+}
+
+.warning {
+    color: #d08a00;
+    margin-bottom: 4px;
+}
+
+.command {
+    display: block;
+    font-size: small;
+    word-break: break-all;
+    user-select: all;
+    padding: 4px;
+    border: 1px dashed #888888;
 }
